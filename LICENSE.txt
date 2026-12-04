@@ -1,0 +1,65 @@
+﻿HWTOOL9 – Lizenz / License
+© 2026 Björn Scherf · https://alpha10.de
+
+DEUTSCH
+
+1. HWTOOL9 (Programm und Dokumentation) ist urheberrechtlich geschützt.
+   Rechteinhaber ist Björn Scherf.
+
+2. Kostenlos nutzen dürfen das Programm
+   - Privatpersonen für private, nicht-kommerzielle Zwecke,
+   - gemeinnützige Vereine und Organisationen,
+   - Schulen für Unterricht und Schulverwaltung.
+
+3. Jede kommerzielle Nutzung braucht eine vorherige schriftliche
+   Genehmigung. Dazu zählen Firmen, Selbstständige und Freiberufler,
+   geschäftlich genutzte Geräte und IT-Dienstleistungen für Dritte.
+   Anfrage über https://alpha10.de
+
+4. Weitergabe nur unverändert und kostenlos, mit dieser Lizenz und ohne
+   das Programm als eigenes Werk auszugeben. Verändern und veränderte
+   Fassungen weitergeben ist nicht erlaubt; das Skript darf zum eigenen
+   privaten Gebrauch gelesen und ausgeführt werden. Gesetzlich erlaubte
+   Handlungen (§§ 69d, 69e UrhG) bleiben unberührt.
+
+5. Das Programm liest Hardware- und Systemdaten nur lesend über Windows
+   aus und ändert nichts am System. Es wird ohne Gewähr überlassen, die
+   angezeigten Werte können unvollständig oder falsch sein. Nutzung auf
+   eigene Gefahr. Haftung nur bei Vorsatz und grober Fahrlässigkeit, bei
+   Verletzung von Leben, Körper oder Gesundheit und nach dem
+   Produkthaftungsgesetz.
+
+6. Wer gegen diese Bedingungen verstößt, verliert das Nutzungsrecht.
+   Es gilt deutsches Recht; zwingender Verbraucherschutz bleibt
+   unberührt. Maßgeblich ist die deutsche Fassung.
+
+ENGLISH
+
+1. HWTOOL9 (program and documentation) is protected by copyright.
+   The rights holder is Björn Scherf.
+
+2. Free use is permitted for
+   - private individuals for private, non-commercial purposes,
+   - non-profit associations and organizations,
+   - schools for teaching and school administration.
+
+3. Any commercial use requires prior written permission. This includes
+   companies, self-employed persons and freelancers, devices used for
+   business, and IT services for third parties.
+   Request via https://alpha10.de
+
+4. Redistribution only unchanged and free of charge, together with this
+   license and without presenting the program as your own work. Modifying
+   it or passing on modified versions is not allowed; the script may be
+   read and run for your own private use. Acts permitted by law remain
+   unaffected.
+
+5. The program only reads hardware and system data from Windows and does
+   not change the system. It is provided without warranty; the values
+   shown may be incomplete or wrong. Use at your own risk. Liability only
+   for intent and gross negligence, injury to life, body or health, and
+   under the German Product Liability Act.
+
+6. Violating these terms ends the right to use the program. German law
+   applies; mandatory consumer protection remains unaffected. The German
+   version is authoritative.
