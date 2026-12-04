@@ -1,147 +1,36 @@
-<div align="center">
+# HWTOOL9
 
-# 🖥️ HWTOOL9
+![Windows](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?logo=windows&logoColor=white)
+![Version](https://img.shields.io/badge/Version-9.1-0F6CBD)
+![License](https://img.shields.io/badge/Lizenz-Freeware%20privat-8A6D00)
 
-**Hardware-Informationen für Windows — lokal, schnell und übersichtlich**
+Windows-Tool, das die Hardware und wichtige Systemdaten des PCs ausliest und übersichtlich anzeigt: CPU, RAM, Grafikkarte, Laufwerke mit SMART-Werten, Netzwerk, USB-Verlauf, Akku, Sicherheit und mehr.
 
-[![Version](https://img.shields.io/badge/Version-10.0-0F6CBD?style=for-the-badge)](https://alpha10.de/tools/Alpha10-HWTOOL9.php)
-[![Plattform](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D6?style=for-the-badge&logo=windows&logoColor=white)](https://alpha10.de/tools/Alpha10-HWTOOL9.php)
-[![Preis](https://img.shields.io/badge/Preis-kostenlos-2E7D32?style=for-the-badge)](https://alpha10.de/tools/Alpha10-HWTOOL9.php)
-[![Installation](https://img.shields.io/badge/Installation-nicht%20nötig-2E7D32?style=for-the-badge)](#-download)
 
-[![Python](https://img.shields.io/badge/Python-3.12%2B-3776AB?style=flat-square&logo=python&logoColor=white)](https://www.python.org/)
-[![PySide6](https://img.shields.io/badge/GUI-PySide6-41CD52?style=flat-square&logo=qt&logoColor=white)](https://doc.qt.io/qtforpython/)
-[![Sprachen](https://img.shields.io/badge/Sprachen-DE%20%7C%20EN-blue?style=flat-square)](#-oberfläche)
-[![Datenschutz](https://img.shields.io/badge/Daten-bleiben%20lokal-success?style=flat-square&logo=shieldsdotio&logoColor=white)](#-datenschutz)
+## Deutsch
 
-</div>
+`HWTOOL9.exe` starten, keine Installation nötig. Links eine Kategorie anklicken, sie wird erst dann geladen. Für BitLocker, TPM-Details, SSD-Zustand und die optionalen Windows-Funktionen braucht das Tool Administratorrechte, das geht direkt im Startfenster.
 
----
+Oben lassen sich die aktuelle Kategorie neu laden (auch F5) und in die Zwischenablage kopieren. „Exportieren“ speichert alle Kategorien als PDF, HTML, CSV oder JSON. Sprache (Deutsch/Englisch) und helles oder dunkles Design werden unten links umgeschaltet und beim nächsten Start übernommen.
 
-## 📖 Über HWTOOL9 64bit
+Das Tool liest nur, es ändert nichts am System. Alle Daten bleiben auf dem PC. Der Spendenlink öffnet sich nur auf Klick im Browser.
 
-HWTOOL9 liest die Hardware- und Systemdaten eines 64bit Windows-PCs aus und zeigt sie
-in 22 Kategorien an. Es braucht keine Installation, keine Internetverbindung und
-keine Administratorrechte — mit Rechten liefert es allerdings mehr.
+Anleitung: [Anleitung.pdf](Anleitung.pdf)
 
-Gedacht ist es für die PC-Diagnose, den Support-Alltag, den An- und Verkauf
-gebrauchter Hardware und für alle, die wissen wollen, was eigentlich in ihrem
-Rechner steckt.
+**Lizenz:** Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). Weitergabe nur unverändert und kostenlos, Details in [LICENSE.txt](LICENSE.txt). Nutzung auf eigene Gefahr.
 
-> **Version 10.0 ist eine vollständige Neuentwicklung.** Die Vorgängerversionen
-> waren ein PowerShell-Skript mit WPF-Oberfläche; 10.0 ist in Python mit Qt neu
-> geschrieben, liest deutlich mehr aus und lädt in etwa der halben Zeit.
+## English
 
----
+Run `HWTOOL9.exe`, no installation needed. Click a category on the left, it is only loaded then. BitLocker, TPM details, SSD health and the optional Windows features need administrator rights; you can restart as admin from the start window.
 
-## ⬇️ Download
+At the top you can reload the current category (also F5) and copy it to the clipboard. "Export" saves all categories as PDF, HTML, CSV or JSON. Language (German/English) and light or dark theme are switched at the bottom left and remembered for the next start.
 
-**[HWTOOL9 kostenlos herunterladen →](https://alpha10.de/tools/Alpha10-HWTOOL9.php)**
+The tool only reads data and never changes the system. Everything stays on your PC. The donation link only opens in your browser when clicked.
 
-Eine einzelne `HWTOOL9.exe`, rund 49 MB. Herunterladen, doppelklicken, fertig.
-Kein Installer, keine Laufzeitumgebung, keine Registry-Einträge.
+Manual: [Anleitung.pdf](Anleitung.pdf)
+
+**License:** Freeware for private individuals, non-profit associations and schools. Commercial use only with written permission, request via [alpha10.de](https://alpha10.de). May only be passed on unchanged and free of charge, see [LICENSE.txt](LICENSE.txt). Use at your own risk.
 
 ---
 
-##  Was wird ausgelesen
-
-<table>
-<tr><td width="50%" valign="top">
-
-**System & Rechenkern**
-- Übersicht (OS, Build, Laufzeit, Aktivierung)
-- CPU (Kerne, Cache je Ebene, Sockel, Befehlssätze)
-- Arbeitsspeicher (Teilenummer, Takt, Rang, XMP-Erkennung)
-- Grafikkarte (echter VRAM, Treiber)
-- Chipsatz
-- Mainboard & BIOS (inkl. PCIe-/M.2-Steckplätze)
-- Gehäuse
-
-</td><td width="50%" valign="top">
-
-**Geräte & Peripherie**
-- Speicher (SSD-Verschleiß, TBW, SMART)
-- Netzwerk (IP, WLAN, Firewall, VPN)
-- USB (inkl. Verlauf aller je verbundenen Geräte)
-- Bluetooth (Adapter, gekoppelte Geräte, Profile)
-- Monitore (native Auflösung, HDR, Farbprofil)
-- Audio, Eingabegeräte, Drucker
-- Akku (Gesundheit, Zyklen)
-
-</td></tr>
-<tr><td width="50%" valign="top">
-
-**Zustand & Sicherheit**
-- Sensoren (Spannungen, Temperaturen, Lüfter, Netzteil)
-- Sicherheit (TPM, Secure Boot, BitLocker, Defender, VBS)
-
-</td><td width="50%" valign="top">
-
-**Software & Start**
-- Autostart & Dienste
-- Windows-Funktionen
-- Updates
-- Weitere Geräte
-
-</td></tr>
-</table>
-
-### 🔍 Ein paar Werte, die andere Tools weglassen
-
-| Wert | Warum interessant |
-|---|---|
-| **TBW** — insgesamt geschriebene Datenmenge | Der ehrlichste Verschleißmaßstab einer SSD. Die Herstellergarantie ist genau darauf bezogen. HWTOOL9 rechnet zusätzlich die Schreiblast pro Betriebstag aus. |
-| **Konfigurierte vs. nominale RAM-Taktrate** | Zeigt, ob XMP/EXPO wirklich aktiv ist — eine der häufigsten Fragen bei selbstgebauten PCs. |
-| **Maximale Bildwiederholrate** | Kommt aus dem CTA-Erweiterungsblock der Monitor-EDID. Ohne den meldet ein 165-Hz-Monitor fälschlich 60 Hz. |
-| **Erweiterungssteckplätze** | Welcher PCIe- und M.2-Steckplatz belegt ist und mit welcher Anbindung — direkt aus der Firmware-Tabelle. |
-| **Verzögert startende Dienste** | Getrennt ausgewiesen, denn kurz nach dem Hochfahren sind die völlig normal gestoppt und wären sonst ein Fehlalarm. |
-| **Fehlgeschlagene Updates** | Mit Fehlercode und Zeitpunkt aus dem Ereignisprotokoll — die Information, die man bei „warum installiert der nichts mehr?" tatsächlich braucht. |
-
----
-
-##  Zwei Betriebsmodi
-
-|  | Normalmodus | Admin-Modus |
-|---|---|---|
-| Voraussetzung | keine | als Administrator gestartet |
-| Grundfunktion | vollständig | vollständig |
-| SSD-Verschleiß (NVMe) | ✅ | ✅ |
-| TPM-Details, BitLocker, SATA-SMART | Hinweis statt Wert | ✅ |
-| Quellen je Wert | Primärquellen | zusätzliche Gegenprüfungen |
-
----
-
-##  Datenschutz
-
-HWTOOL9 arbeitet vollständig lokal:
-
-- ❌ Keine Übertragung an den Hersteller oder an Dritte
-- ❌ Keine Telemetrie, kein Konto, keine Registrierung
-- ❌ **Überhaupt keine Netzwerkverbindung** — HWTOOL9 fragt auch bei Microsoft
-  nichts ab; für die Suche nach neuen Updates öffnest du Windows Update selbst
-- ❌ Keine Installation, keine Änderungen am System
-
-> ⚠️ **Hinweis:** Ein erstellter Bericht kann personenbezogene Daten enthalten
-> (Computername, Benutzername, Seriennummern, IP- und MAC-Adressen). Prüfe ihn,
-> bevor du ihn weitergibst.
-
----
-
-##  Haftungsausschluss
-
-Die Nutzung erfolgt **auf eigene Gefahr**. Es wird keine Gewähr für die
-Vollständigkeit oder Richtigkeit der angezeigten Daten übernommen.
-
-Die Werte stammen aus dem, was Windows und die Firmware des Geräts melden —
-diese Angaben sind je nach Hersteller unvollständig oder schlicht falsch. Als
-„geschätzt" gekennzeichnete Werte sind ausdrücklich Näherungen. Eine Haftung für
-Schäden aus Nutzung oder Nichtnutzung ist ausgeschlossen, soweit gesetzlich
-zulässig.
-
----
-
-<div align="center">
-
-Kostenlos nutzbar · Benutzung auf eigene Gefahr
-
-</div>
+© 2026 Alpha10.de · [Ko-fi](https://ko-fi.com/alpha10) · [alpha10.de](https://alpha10.de)
