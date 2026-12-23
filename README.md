@@ -6,6 +6,7 @@
 
 Windows-Tool, das die Hardware und wichtige Systemdaten des PCs ausliest und übersichtlich anzeigt: CPU, RAM, Grafikkarte, Laufwerke mit SMART-Werten, Netzwerk, USB-Verlauf, Akku, Sicherheit und mehr.
 
+Tool-Seite und Download: https://alpha10.de/tools/Alpha10-HWTOOL9.php
 
 ## Deutsch
 
@@ -15,9 +16,10 @@ Oben lassen sich die aktuelle Kategorie neu laden (auch F5) und in die Zwischena
 
 Das Tool liest nur, es ändert nichts am System. Alle Daten bleiben auf dem PC. Der Spendenlink öffnet sich nur auf Klick im Browser.
 
-Anleitung: [Anleitung.pdf](Anleitung.pdf)
 
-**Lizenz:** Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). Weitergabe nur unverändert und kostenlos, Details in [LICENSE.txt](LICENSE.txt). Nutzung auf eigene Gefahr.
+**Lizenz:** Freeware für Privatpersonen, gemeinnützige Vereine und Schulen. Kommerzielle Nutzung nur mit schriftlicher Genehmigung, Anfrage über [alpha10.de](https://alpha10.de). Weitergabe nur unverändert und kostenlos.
+Nutzung auf eigene Gefahr!
+
 
 ## English
 
@@ -27,9 +29,11 @@ At the top you can reload the current category (also F5) and copy it to the clip
 
 The tool only reads data and never changes the system. Everything stays on your PC. The donation link only opens in your browser when clicked.
 
-Manual: [Anleitung.pdf](Anleitung.pdf)
 
-**License:** Freeware for private individuals, non-profit associations and schools. Commercial use only with written permission, request via [alpha10.de](https://alpha10.de). May only be passed on unchanged and free of charge, see [LICENSE.txt](LICENSE.txt). Use at your own risk.
+**License:** Freeware for private individuals, non-profit associations and schools. Commercial use only with written permission, request via [alpha10.de](https://alpha10.de).
+Use at your own risk! 
+
+Tool-Website and Download: Tool-Seite und Download: https://alpha10.de/tools/Alpha10-HWTOOL9.php 
 
 ---
 
