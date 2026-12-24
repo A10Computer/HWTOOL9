@@ -8,6 +8,8 @@ Windows-Tool, das die Hardware und wichtige Systemdaten des PCs ausliest und üb
 
 Tool-Seite und Download: https://alpha10.de/tools/Alpha10-HWTOOL9.php
 
+![Alpha10 HWTool9 – hell](screenshot-hell.png)
+
 ## Deutsch
 
 `HWTOOL9.exe` starten, keine Installation nötig. Links eine Kategorie anklicken, sie wird erst dann geladen. Für BitLocker, TPM-Details, SSD-Zustand und die optionalen Windows-Funktionen braucht das Tool Administratorrechte, das geht direkt im Startfenster.
